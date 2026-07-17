@@ -1,0 +1,4 @@
+## Changelog Table for releases
+| Version | Date       | Description     |
+|---------|------------|-----------------|
+| 0.1.0   | 2026-07-17 | Initial release |
