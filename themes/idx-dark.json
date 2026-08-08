@@ -55,7 +55,7 @@
         "editor.document_highlight.read_background": "#83431466",
         "editor.document_highlight.write_background": "#83431499",
 
-        "scrollbar_thumb.background": "#6a737d33",
+        "scrollbar.thumb.background": "#6a737d33",
         "scrollbar.thumb.hover_background": "#6a737d88",
         "scrollbar.thumb.border": "#00000000",
         "scrollbar.track.background": "#00000000",
